@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>장동현 | 뉴발란스 Partner Management Coordinator 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&display=swap");
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+        :root {
+            --sk-black: #E4002B;
+            /* 뉴발란스 테마 컬러 적용 */
+            --sk-white: #FFFFFF;
+            --sk-grey: #F5F5F5;
+            --sk-border: #EEEEEE;
+        }
+
+        body {
+            font-family: "Pretendard", sans-serif;
+            background-color: var(--sk-white);
+            color: var(--sk-black);
+            letter-spacing: -0.03em;
+        }
+
+        .font-inter {
+            font-family: "Inter", sans-serif;
+            letter-spacing: 0.05em;
+        }
+
+        .text-accent {
+            color: var(--sk-black);
+        }
+
+        .bg-accent {
+            background-color: var(--sk-black);
+        }
+
+        .border-accent {
+            border-color: var(--sk-black);
+        }
+
+        .cyber-card {
+            background: var(--sk-white);
+            border: 1px solid var(--sk-border);
+            transition: all 0.3s ease;
+            box-shadow: none;
+        }
+
+        .cyber-card:hover {
+            border-color: var(--sk-black);
+            transform: translateY(-2px);
+        }
+
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease-in-out;
+        }
+
+        .accordion-content>div {
+            overflow: hidden;
+        }
+
+        .accordion-item.active .accordion-content {
+            grid-template-rows: 1fr;
+        }
+
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--sk-grey);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #CCCCCC;
+            border-radius: 0px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--sk-black);
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+
+        .sk-border {
+            border-color: var(--sk-border);
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-black selection:text-white">
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-inter font-extrabold text-xl tracking-tight text-black uppercase">Donghyun <span
+                    class="text-accent underline decoration-1 underline-offset-4">Jang</span></span>
+            <div
+                class="hidden md:flex space-x-8 text-[10px] font-inter tracking-[0.2em] text-gray-400 font-bold uppercase">
+                <a href="#intro" class="hover:text-black transition">01. Intro</a>
+                <a href="#crm" class="hover:text-[#E4002B] transition">02. Partner Growth & Retention</a>
+                <a href="#frontline" class="hover:text-[#E4002B] transition">03. Retail Operations (SOP)</a>
+                <a href="#ai-ops" class="hover:text-[#E4002B] transition">04. Data Reporting & Automation</a>
+                <a href="#archive" class="hover:text-black transition">05. Partner Communication</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="intro"
+        class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen flex flex-col justify-center border-b border-gray-100">
+        <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+            <div
+                class="w-48 h-48 md:w-72 md:h-72 flex-shrink-0 overflow-hidden border border-gray-100 sk-border rounded-none p-1 bg-white relative">
+                <img src="./assets/profile.jpg" class="w-full h-full object-cover transition duration-700"
+                    alt="프로필 사진" />
+            </div>
+
+            <div class="flex-1 space-y-8">
+                <div
+                    class="inline-block px-3 py-1 bg-[#E4002B] text-white text-[9px] font-inter font-bold tracking-[0.3em] uppercase mb-2">
+                    PARTNER MANAGEMENT COORDINATOR
+                </div>
+
+                <h1
+                    class="text-4xl md:text-5xl lg:text-7xl font-extrabold text-black leading-[1.1] tracking-tighter break-keep mb-6">
+                    데이터 기반 리포팅과 현장 소통으로,<br />
+                    뉴발란스 파트너 매장의 <span
+                        class="underline decoration-1 underline-offset-8 decoration-[#E4002B] text-[#E4002B]">매출 성장과 O2O
+                        리텐션</span>을 이끕니다.
+                </h1>
+
+                <div class="flex flex-wrap items-center gap-2 mb-6">
+                    <span
+                        class="px-3 py-1.5 bg-gray-50 border border-gray-200 text-[#B30022] text-[12px] font-bold tracking-tight rounded-sm">파트너
+                        성과 182%↑</span>
+                    <span
+                        class="px-3 py-1.5 bg-gray-50 border border-gray-200 text-[#B30022] text-[12px] font-bold tracking-tight rounded-sm">이탈
+                        방어 12.5%p</span>
+                    <span
+                        class="px-3 py-1.5 bg-gray-50 border border-gray-200 text-[#B30022] text-[12px] font-bold tracking-tight rounded-sm">리포팅
+                        리드타임 85%↓</span>
+                </div>
+
+                <p class="text-xl text-gray-600 leading-relaxed max-w-2xl font-light break-keep">
+                    현장의 동선과 판매 데이터를 직접 파악해 개선하고, 오프라인 이탈 고객을 온라인으로 연결하는 O2O 리텐션 전문가입니다. 40여 개 브랜드 파트너의 데이터를 분석해 성과를 182%
+                    증대시킨 기획력과 리포팅 자동화 역량을 바탕으로, 뉴발란스 파트너 매장과 적극적으로 소통하며 비즈니스 성장을 돕겠습니다.
+                </p>
+
+                <div
+                    class="flex items-center gap-6 text-[10px] font-bold text-gray-400 pt-4 font-inter tracking-[0.2em] uppercase">
+                    <span class="text-[#E4002B]">리테일 매장 관리</span>
+                    <span class="w-1 h-1 bg-[#E4002B] rounded-full"></span>
+                    <span class="text-[#E4002B]">O2O 리텐션</span>
+                    <span class="w-1 h-1 bg-[#E4002B] rounded-full"></span>
+                    <span class="text-[#E4002B]">파트너 커뮤니케이션</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="crm" class="py-24 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 flex flex-col md:flex-row justify-between items-end gap-6">
+                <div>
+                    <span
+                        class="text-[#E4002B] font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">02.
+                        Partner Growth & Retention</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">행동 데이터 기반 파트너 성과 관리 및
+                        리텐션 전략</h2>
+                    <p class="text-gray-600 mt-6 max-w-3xl text-sm leading-relaxed font-light break-keep">
+                        파트너(브랜드)의 단기 성과에 급급한 비효율을 진단하고, 행동 데이터 기반의 O2O 리텐션 전략을 통해 실질적인 파트너 비즈니스 성장을 견인합니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-12">
+                <div
+                    class="cyber-card flex flex-col md:flex-row border border-gray-100 overflow-hidden bg-white sk-border mb-12">
+                    <div
+                        class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-r border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex flex-col items-center justify-center p-2">
+                            <img src="./assets/img-crm-fashion-l.png"
+                                class="w-full h-full object-contain transition duration-700 mb-2" alt="Data 1" />
+                            <span class="text-[9px] font-inter text-gray-500 tracking-tight text-center">진성/관심/이탈 3개 행동
+                                지표 기준 정밀 코호트 분류</span>
+                        </div>
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex flex-col items-center justify-center p-2">
+                            <img src="./assets/img-crm-fashion-l2.jpg"
+                                class="w-full h-[150px] md:h-full object-contain transition duration-700 mb-2"
+                                alt="Data 2" />
+                            <span class="text-[9px] font-inter text-gray-500 tracking-tight text-center">경쟁사 비교성과 및 재구매율
+                                파악</span>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                        <h3 class="font-bold text-2xl text-black mb-6 tracking-tight">B2B 파트너 대상 코호트 데이터 분석 및 전략적 성과 견인
+                            <span
+                                class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">Partner
+                                Growth</span>
+                        </h3>
+                        <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                            <p><strong
+                                    class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Problem:</strong>
+                                파트너(브랜드 운영진)가 단기 성과를 위해 남발하던 일괄 푸시 발송의 비효율 및 유저 피로도 누적.</p>
+                            <p><strong
+                                    class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong>
+                                유저 행동(진성/관심/이탈) 코호트 데이터를 분석해 '피로도 3일 캡(Cap)' 정책을 파트너사에 컨설팅하고 전사 도입.</p>
+                            <p class="pt-4 border-t border-gray-100"><strong
+                                    class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                                파트너 어카운트 포인트 소진액 전년 대비 182% 증대 및 총 충전 포인트 203% 향상으로 파트너 성장 달성.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="cyber-card flex flex-col md:flex-row-reverse border border-gray-100 overflow-hidden bg-white sk-border mb-12">
+                    <div
+                        class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-l border-gray-100 bg-gray-50 flex flex-col gap-px">
+                        <div
+                            class="flex-1 h-full relative group cursor-pointer overflow-hidden bg-white flex flex-col items-center justify-center p-2">
+                            <img src="./assets/img-crm-beauty-r2.png"
+                                class="w-full h-full object-contain transition duration-700 mb-2" alt="Data 3" />
+                            <span class="text-[9px] font-inter text-gray-500 tracking-tight text-center">30일 장바구니 핵심 접점
+                                퍼널 — 이탈률 60% 측정 기준</span>
+                        </div>
+                        <div
+                            class="relative group cursor-pointer overflow-hidden bg-white flex flex-col items-center justify-center p-2 flex-1 border-t border-gray-100">
+                            <img src="./assets/img-crm-beauty-r.png"
+                                class="w-full h-[150px] md:h-full object-contain transition duration-700 mb-2"
+                                alt="Data 4" />
+                            <span class="text-[9px] font-inter text-gray-500 tracking-tight text-center">1회 이상 주문 고객 코호트
+                                분석</span>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                        <h3 class="font-bold text-2xl text-black mb-6 tracking-tight">B2C 유저 데이터 기반 넛지(Nudge) 기획 및 이탈률
+                            방어
+                            <span
+                                class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">O2O
+                                Retention</span>
+                        </h3>
+                        <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                            <p><strong
+                                    class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Problem:</strong>
+                                핵심 전환 접점(장바구니, 결제창)에서 60%에 달하는 대규모 고객 이탈 발생.</p>
+                            <p><strong
+                                    class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong>
+                                오프라인 매장에서 나가는 고객의 발길을 돌리듯, 이탈 찰나를 캐치하는 조건부 트리거 기반 3단계 넛지 기획 및 적용.</p>
+                            <p class="pt-4 border-t border-gray-100"><strong
+                                    class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                                핵심 접점 이탈률을 47.5%로 통제하여 12.5%p 방어 및 타겟 재구매율 8% 상승.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="frontline" class="py-24 px-6 max-w-7xl mx-auto border-b border-gray-100 bg-white">
+        <div class="mb-16">
+            <span class="text-[#E4002B] font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">03.
+                Retail Operations (SOP)</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">
+                글로벌 리테일 환경의 O2O 최적화 및 오프라인 현장 개선
+            </h2>
+            <p class="text-gray-600 mt-6 max-w-2xl text-sm leading-relaxed font-light break-keep">
+                오프라인 매장 현장의 비효율을 직접 눈으로 파악해 동선을 개선하고, 수기 데이터를 디지털화하여 온·오프라인 채널 간 시너지를 창출합니다.
+            </p>
+        </div>
+
+        <div class="space-y-8">
+            <div class="cyber-card flex flex-col md:flex-row border border-gray-100 overflow-hidden bg-white sk-border">
+                <div
+                    class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-r border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                    <div
+                        class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/stanley-ref-1.jpg"
+                            class="w-full h-full object-contain transition duration-700" alt="프로모션 기획안" />
+                    </div>
+                    <div
+                        class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/stanley-ref-2.jpg" class="w-full h-full object-cover transition duration-700"
+                            alt="현장 VOC 데이터화" />
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="font-bold text-2xl text-black border-l-4 border-[#E4002B] pl-5 tracking-tight mb-6">
+                        수기 데이터 자산화 및 O2O 파트너십 관리
+                        <span
+                            class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">STANLEY
+                            BLACK&DECKER</span>
+                    </h3>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                        <p><strong
+                                class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong>
+                            오프라인 체험센터 내방 고객의 수기 VOC를 디지털 DB화하고, 벤더사(파트너) 대상 기획서 기반 미팅 조율 리딩.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong
+                                class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                            O2O 연계 캠페인 전개 및 오프라인 유효 파이프라인 1.2k 증대.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="cyber-card flex flex-col md:flex-row-reverse border border-gray-100 overflow-hidden bg-white sk-border">
+                <div
+                    class="w-full md:w-1/2 h-80 md:h-auto border-b md:border-b-0 md:border-l border-gray-100 bg-gray-50 grid grid-cols-2 gap-px">
+                    <div
+                        class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/ikea-ref-1.jpg" class="w-full h-full object-contain transition duration-700"
+                            alt="IKEA 매장 시스템" />
+                    </div>
+                    <div
+                        class="relative group cursor-pointer overflow-hidden bg-white flex items-center justify-center p-2">
+                        <img src="./assets/ikea-ref-2.jpg" class="w-full h-full object-cover transition duration-700"
+                            alt="Red Line 도입 현장" />
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-12 flex flex-col justify-center">
+                    <h3 class="font-bold text-2xl text-black border-l-4 border-[#E4002B] pl-5 tracking-tight mb-6">
+                        물리적 기준선(Red Line) 도입으로 매장 동선 효율화
+                        <span
+                            class="block text-[10px] text-gray-400 font-inter mt-3 font-normal uppercase tracking-[0.2em]">IKEA
+                            Canada</span>
+                    </h3>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed">
+                        <p><strong
+                                class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Action:</strong>
+                            오프라인 현장의 모호한 재고 보충 기준을 분석하여 물리적 기준선(Red Line)으로 시각화 단독 제안 및 부착.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong
+                                class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                            관리자의 불필요한 현장 확인 동선을 100% 제거하고 운영 리드타임 대폭 개선.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai-ops" class="py-24 px-6 border-b border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <span class="text-black font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">04. Data
+                    Reporting & Automation</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-black mb-6 tracking-tighter">
+                    데이터 기반 매장 리포팅 자동화(RPA) 워크플로우 구축
+                </h2>
+                <p class="text-gray-600 max-w-3xl text-sm leading-relaxed font-light break-keep">
+                    파트너 매장과의 원활한 소통 시간을 극대화하기 위해, 현장 파트너 관리자가 처리해야 할 반복적인 성과 데이터 취합 및 리포팅 업무를 자동화합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <div class="cyber-card p-8 md:p-10 flex flex-col h-full bg-white sk-border">
+                    <h3 class="text-xl font-bold text-black mb-2 flex justify-between items-center tracking-tight">
+                        글로벌 비즈니스 자동화 파이프라인 및 리포팅 구축
+                        <span
+                            class="text-[9px] font-inter text-gray-400 border border-gray-100 px-2 py-1 uppercase tracking-wider">Productivity</span>
+                    </h3>
+                    <p
+                        class="text-black text-[10px] font-inter font-bold tracking-[0.2em] uppercase mb-4 border-b border-gray-100 pb-4">
+                        Agentic Workflow & API Automation
+                    </p>
+                    <div
+                        class="bg-gray-50 border border-gray-100 p-5 mb-8 rounded-none space-y-3 text-[13px] text-gray-600 font-light">
+                        <p><strong class="text-black font-inter tracking-wider uppercase text-[11px]">Action:</strong>
+                            데이터 소싱부터 배포까지의 수작업 프로세스를 n8n 모듈화 및 AI Agent 기반으로 완전 자동화 설계.</p>
+                        <p class="pt-3 border-t border-gray-200"><strong
+                                class="text-[#E4002B] font-inter tracking-wider uppercase text-[11px]">Result:</strong>
+                            전 과정 리드타임 85% 단축. 뉴발란스 파트너 매장의 실적 데이터 및 성과 리포팅 자동화에 즉각 활용.</p>
+                        <p class="text-[12px] font-semibold text-gray-500">▶ CX Value : 리포팅 데이터 취합 리소스를 대폭 줄여, 매장 현장 관리와
+                            파트너 컨설팅에 더 많은 시간을 집중할 수 있습니다.</p>
+                    </div>
+                    <div class="mb-8">
+                        <h4
+                            class="text-[11px] font-bold text-black mb-4 border-l-2 border-black pl-3 uppercase tracking-widest">
+                            MCP-Based Agentic Architecture
+                        </h4>
+                        <div
+                            class="bg-white border border-gray-100 p-1 rounded-none relative group cursor-pointer overflow-hidden sk-border">
+                            <img src="./assets/pickpilot-main.png"
+                                class="w-full h-auto object-cover transition duration-700"
+                                alt="PickPilot Architecture" />
+                        </div>
+                        <p
+                            class="mt-4 text-[13px] text-gray-500 leading-relaxed bg-gray-50 p-4 border-l-2 border-gray-200 font-light">
+                            단순 매크로(RPA)를 넘어, MCP 서버 기반 에이전트가 API를 직접 제어하며 <strong class="text-black">[데이터 수집 ➔ AI 가공 ➔
+                                콘텐츠 렌더링]</strong>을 자율 수행합니다.
+                        </p>
+                    </div>
+                    <div class="mb-6">
+                        <h4
+                            class="text-[11px] font-bold text-black mb-4 border-l-2 border-black pl-3 uppercase tracking-widest">
+                            Output Examples
+                        </h4>
+                        <div class="grid grid-cols-2 gap-2 h-24 md:h-32">
+                            <div
+                                class="h-full border border-gray-100 bg-gray-50 relative group cursor-pointer overflow-hidden">
+                                <img src="./assets/pickpilot5.jpg"
+                                    class="w-full h-full object-cover cursor-pointer hover:scale-105 transition duration-300"
+                                    alt="Result 1" />
+                            </div>
+                            <div
+                                class="h-full border border-gray-100 bg-gray-50 relative group cursor-pointer overflow-hidden">
+                                <img src="./assets/pickpilot6.jpg"
+                                    class="w-full h-full object-cover cursor-pointer hover:scale-105 transition duration-300"
+                                    alt="Result 2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="cyber-card p-8 md:p-10 flex flex-col justify-center relative overflow-hidden h-full bg-white">
+                    <div
+                        class="absolute -right-10 -top-10 text-[120px] font-inter font-black text-gray-50 pointer-events-none uppercase">
+                        AI
+                    </div>
+                    <h3
+                        class="text-xl font-bold text-black mb-2 flex justify-between items-center relative z-10 tracking-tight">
+                        AI 운영 컴플라이언스 100% 통제 및 시스템 안정화
+                        <span
+                            class="text-[9px] font-inter text-gray-400 border border-gray-100 px-2 py-1 uppercase tracking-wider">Data
+                            Routing</span>
+                    </h3>
+                    <p
+                        class="text-black text-[10px] font-inter font-bold tracking-[0.2em] uppercase mb-6 border-b border-gray-100 pb-4 relative z-10">
+                        Zero-touch Operations
+                    </p>
+                    <div
+                        class="bg-gray-50 border border-gray-100 p-5 text-[13px] relative z-10 mb-8 rounded-none font-light text-gray-600">
+                        <p class="mb-3">
+                            <strong class="text-black font-inter tracking-wider uppercase text-[11px]">Background &
+                                Goal:</strong>
+                            비정형 데이터 분석 시 할루시네이션 등 윤리적 리스크 통제 필요. Temperature 0.3 고정 및 Bad Keyword DB 연동
+                            Human-in-the-Loop 시스템 설계.
+                        </p>
+                        <p class="pt-3 border-t border-gray-200">
+                            <strong
+                                class="text-[#E4002B] font-inter tracking-wider uppercase text-[11px]">Impact:</strong>
+                            AI 자동화 과정의 리스크를 100% 자동 필터링하며, 조직 내에 안전하고 신뢰할 수 있는 자동화 시스템 구축.
+                        </p>
+                        <p class="text-[12px] font-semibold text-gray-500 mt-2">▶ CX Value : 오류 없는 무결점의 데이터 리포팅을 파트너 매장에
+                            제공하여 비즈니스 소통의 신뢰도를 높입니다.</p>
+                    </div>
+
+                    <div class="mb-8 relative z-10">
+                        <div
+                            class="border border-gray-100 bg-white overflow-hidden group cursor-pointer relative sk-border">
+                            <img src="./assets/ai-voc-2.png" class="w-full h-auto object-cover transition duration-700"
+                                alt="Pipeline Architecture" />
+                        </div>
+                        <p class="text-center text-[10px] text-gray-400 mt-3 font-inter tracking-widest uppercase">n8n &
+                            LLM 기반 VOC 라우팅 오케스트레이션 설계</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai-voc-1.png"
+                                    class="w-full h-full object-contain transition duration-500"
+                                    alt="Data Extraction" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-black block mb-2 text-[10px] font-inter uppercase tracking-widest border-l-2 border-black pl-3">[STEP
+                                    1] Data Extract</strong>
+                                <p class="text-[12px] text-gray-500 leading-tight font-light">VOC 데이터 임베딩 및 Supabase 적재를
+                                    통한 기초 데이터 구조화.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai-voc-4.png"
+                                    class="w-full h-full object-contain transition duration-500"
+                                    alt="AI Intelligence" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-black block mb-2 text-[10px] font-inter uppercase tracking-widest border-l-2 border-black pl-3">[Step
+                                    2] AI Intelligence</strong>
+                                <p class="text-[12px] text-gray-500 leading-tight font-light">보수적인 Temperature 세팅으로 객관성
+                                    확보 및 할루시네이션 원천 차단.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-4">
+                            <div
+                                class="h-32 border border-gray-100 bg-white overflow-hidden group cursor-pointer relative rounded-none sk-border">
+                                <img src="./assets/ai-voc-3.png"
+                                    class="w-full h-full object-contain transition duration-300"
+                                    alt="Fallback Routing" />
+                            </div>
+                            <div>
+                                <strong
+                                    class="text-black block mb-1 text-xs font-inter uppercase tracking-widest border-l-2 border-black pl-2">[Step
+                                    3] Fallback Routing</strong>
+                                <p class="text-[13px] text-gray-400 leading-tight">Bad Keyword 감지 시 휴먼 인 더
+                                    루프(Human-in-the-Loop) 우회 로직으로 리스크 100% 방어.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="archive" class="py-24 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <span class="text-black font-inter font-bold text-[9px] tracking-[0.3em] block mb-3 uppercase">05.
+                    Partner Communication</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-black tracking-tighter">크로스펑셔널 협업 및 파트너 커뮤니케이션 조율
+                </h2>
+                <p class="text-gray-600 mt-6 max-w-2xl text-sm leading-relaxed font-light">
+                    매장 관리, 외부 벤더사, 내부 개발 등 다양한 이해관계자 사이에서 적극적이고 주도적인 성향으로 소통하며 문제를 명확하게 구조화합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="cyber-card p-10 bg-white sk-border flex flex-col h-full">
+                    <div class="flex justify-between items-start mb-8">
+                        <div>
+                            <h3 class="text-xl font-bold text-black tracking-tight">기획-개발 간 소통 프로세스 시스템화 및 품질 관리</h3>
+                            <p class="text-[10px] text-gray-400 font-inter mt-2 uppercase tracking-widest">
+                                Cross-Functional Collaboration</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed flex-1">
+                        <p><strong
+                                class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Problem
+                                & Action:</strong>
+                            다수 파트너 어카운트 운영 중 휴먼 에러 발생 리스크 방어. 기획-개발 간 커뮤니케이션 오차를 막기 위해 UUID를 직접 추출하여 공유하고 교차 검증 프로세스
+                            시스템화.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong
+                                class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                            복잡한 문제를 구조화하고 다직군의 협업 환경 내 휴먼 에러를 방지하여 파트너의 신뢰 확보.</p>
+                    </div>
+                </div>
+
+                <div class="cyber-card p-10 bg-white sk-border flex flex-col h-full">
+                    <div class="flex justify-between items-start mb-8">
+                        <div>
+                            <h3 class="text-xl font-bold text-black tracking-tight">오프라인 파트너사(벤더) 미팅 리딩 및 이해관계자 조율</h3>
+                            <p class="text-[10px] text-gray-400 font-inter mt-2 uppercase tracking-widest">Stakeholder
+                                Management</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6 text-sm text-gray-600 font-light leading-relaxed flex-1">
+                        <p><strong
+                                class="text-black font-inter tracking-[0.1em] block mb-2 text-[11px] uppercase">Problem
+                                & Action:</strong>
+                            수집된 오프라인 현장 데이터와 트렌드를 결합하여 기획서를 작성하고, 이를 바탕으로 다수의 외부 벤더사(파트너) 미팅을 직접 주도하여 소통했습니다.</p>
+                        <p class="pt-4 border-t border-gray-100"><strong
+                                class="text-black block mb-2 font-inter tracking-[0.1em] text-[11px] uppercase">Result:</strong>
+                            오프라인 유효 파이프라인 1.2k 증대 및 대외 파트너들과의 목표 정렬을 통해 적극적인 파트너 관리 역량을 증명했습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 bg-[#E4002B] text-white text-center">
+        <div class="max-w-4xl mx-auto space-y-12">
+            <span class="font-inter font-bold text-[10px] tracking-[0.5em] text-white uppercase opacity-80">NEW BALANCE
+                PARTNER MANAGEMENT PORTFOLIO</span>
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter break-keep">
+                데이터 기반의 정확한 매장 리포팅과 적극적인 현장 소통으로,<br />
+                뉴발란스 파트너 매장의 매출 성장과 단단한 상생을 이끌어내겠습니다.
+            </h2>
+            <div class="pt-12 flex flex-col md:flex-row items-center justify-center gap-4 relative z-20">
+                <a href="mailto:wkdehdgus0328@gmail.com"
+                    class="group inline-flex items-center justify-center border border-white px-10 py-4 font-inter font-bold text-xs hover:bg-white hover:border-white hover:text-black transition duration-500 cursor-pointer w-full md:w-auto">
+                    <span class="uppercase tracking-[0.2em] mr-2">Email:</span>
+                    <span class="lowercase tracking-wider">wkdehdgus0328@gmail.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/donghyun-jang-2071593b3/" target="_blank"
+                    class="inline-flex items-center justify-center border border-gray-600 text-gray-400 px-10 py-4 font-inter font-bold text-xs tracking-[0.2em] uppercase hover:bg-white hover:border-white hover:text-black transition duration-500 cursor-pointer w-full md:w-auto">
+                    LinkedIn Profile
+                </a>
+            </div>
+            <p class="text-[rgba(255,255,255,0.7)] font-inter text-[10px] pt-20 tracking-widest uppercase">
+                &copy; 2026 DONGHYUN JANG. NEW BALANCE PARTNER MANAGEMENT PORTFOLIO.
+            </p>
+        </div>
+    </section>
+
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-white/95 hidden flex-col items-center justify-center opacity-0 transition-opacity duration-300 backdrop-blur-sm">
+        <button id="lightbox-close"
+            class="absolute top-6 right-8 text-black hover:text-gray-500 text-5xl font-light transition">
+            &times;
+        </button>
+        <img id="lightbox-img" src="" alt="Enlarged view"
+            class="max-w-[90%] max-h-[90vh] object-contain border border-gray-100 shadow-none pointer-events-auto" />
+        <p class="text-gray-400 font-inter text-[10px] mt-8 tracking-[0.3em] uppercase">
+            Click to close
+        </p>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            const closeBtn = document.getElementById("lightbox-close");
+
+            document.body.addEventListener("click", (e) => {
+                if (e.target.tagName === "IMG" && e.target.id !== "lightbox-img") {
+                    document.body.style.overflow = "hidden";
+                    lightboxImg.src = e.target.src;
+                    lightbox.classList.remove("hidden");
+                    setTimeout(() => lightbox.classList.remove("opacity-0"), 10);
+                }
+            });
+
+            const closeLightbox = () => {
+                document.body.style.overflow = "auto";
+                lightbox.classList.add("opacity-0");
+                setTimeout(() => {
+                    lightbox.classList.add("hidden");
+                    lightboxImg.src = "";
+                }, 300);
+            };
+
+            closeBtn.addEventListener("click", closeLightbox);
+            lightbox.addEventListener("click", (e) => {
+                if (e.target === lightbox || e.target.tagName === "P")
+                    closeLightbox();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && !lightbox.classList.contains("hidden"))
+                    closeLightbox();
+            });
+        });
+    </script>
+</body>
+
+</html>
